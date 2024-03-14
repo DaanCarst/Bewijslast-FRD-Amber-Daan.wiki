@@ -9,6 +9,12 @@
 
 ## 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
 ### Amber:
+Zoals ik had vermeld mocht ik werken aan de nieuwe overzichtspagina voor de blogs en de blogpagina zelf. Hieronder laat ik even de inrichting zien van het project.
+
+Voor het project moest ik een aantal dingen aanmaken. Binnen de map ```routes``` heb ik een map gemaakt genaamd ```blogs```. Dit is zodat ik in de URL de volgende link krijg te zien: mijnwebsite.nl/blogs. Binnen de map ```blogs``` heb ik een nieuwe map gemaakt genaamd ```[...slug]```. Dit is wanneer je op een blog klikt in de overzichtspagina, dat je de desbetreffende content krijgt te zien. 
+
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/7202bfa4-92e6-4361-ba71-837668a115de)
+
 
 
 ### Daan
