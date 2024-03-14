@@ -17,7 +17,7 @@ Binnen het mapje ```src``` heb ik een map moeten aanmaken genaamd ```components`
 
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/7202bfa4-92e6-4361-ba71-837668a115de)
 
-
+Om de overzichtspagina van alle blogs te kunnen maken, heb ik een aantal componenten.
 
 ### Daan
 
