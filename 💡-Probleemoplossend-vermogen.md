@@ -110,6 +110,12 @@ Vervolgens heb ik een ander component genaamd AllBlogs.svelte aangemaakt. Hier w
 ### Wat ik heb gebouwd
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/f63d7cba-a4c7-4546-8d09-ba888607c6bf)
 
+### Teaser.svelte
+Vervolgens heb ik een Teaser component gemaakt waar ik dynamisch de tekst van de overzichtspagina laat zien. In deze blok staat het logo van FRD, de titel, de subtitel en wat content. Ik zal hieronder de code laten zien, hoe het eruit ziet binnen Storyblok en hoe het eindresultaat eruit ziet van de
+
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/1e91eb2c-3d80-4ba6-b7e0-be3415d3f64b)
+
+
 
 ### Daan
 
