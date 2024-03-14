@@ -111,9 +111,48 @@ Vervolgens heb ik een ander component genaamd AllBlogs.svelte aangemaakt. Hier w
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/f63d7cba-a4c7-4546-8d09-ba888607c6bf)
 
 ### Teaser.svelte
-Vervolgens heb ik een Teaser component gemaakt waar ik dynamisch de tekst van de overzichtspagina laat zien. In deze blok staat het logo van FRD, de titel, de subtitel en wat content. Ik zal hieronder de code laten zien, hoe het eruit ziet binnen Storyblok en hoe het eindresultaat eruit ziet van de
+Vervolgens heb ik een Teaser component gemaakt waar ik dynamisch de tekst van de overzichtspagina laat zien. In deze blok staat het logo van FRD, de titel, de subtitel en wat content. Ik zal hieronder de code laten zien, en wat het eindresultaat is van de overzichtspagina:
 
-![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/1e91eb2c-3d80-4ba6-b7e0-be3415d3f64b)
+```svelte
+<script>
+    // Importeer de storyblokEditable functie vanuit de Storyblok package
+    import { storyblokEditable } from "@storyblok/svelte";
+    // Importeer de renderRichText functie vanuit de Storyblok package
+    import { renderRichText } from "@storyblok/js";
+    
+    // Definieer een variabele om de HTML voor de titel van de article te renderen
+    $: articleHTML = renderRichText(blok.title);
+    
+    // Definieer de blok
+    export let blok;
+</script>
+
+<header class="container">
+    <!-- Toon het logo van het blok als dat beschikbaar is -->
+    <img class="logo" src={blok.logo?.filename} alt={blok.logo.name} width="110" height="40">
+ 
+    <!-- Toon de title van het blok -->
+    <h1 class="title" use:storyblokEditable={blok}>
+        {@html articleHTML} <!-- Toon de gerenderde RichText van de titel -->
+    </h1>
+
+    <!-- Toon de subtitle van het blok -->
+    <h2 class="subtitle" use:storyblokEditable={blok}>
+        { blok.subtitle }
+    </h2>
+
+    <!-- Toon de description van het blok -->
+    <div class="center">
+        <p class="description" use:storyblokEditable={blok}>
+            { blok.description }
+        </p>
+    </div>
+</header>
+```
+
+### Wat ik heb gebouwd
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/94ecd064-d78a-43da-9879-b3e7613c7b81)
+
 
 
 
