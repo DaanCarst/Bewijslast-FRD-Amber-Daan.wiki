@@ -11,20 +11,25 @@
 ### Amber:
 Zoals ik had vermeld mocht ik werken aan de nieuwe overzichtspagina voor de blogs en de blogpagina zelf. Hieronder laat ik even de inrichting zien van het project.
 
+### Projectinrichting
 Voor het project moest ik een aantal dingen aanmaken. Binnen de map ```routes``` heb ik een map gemaakt genaamd ```blogs```. Dit is zodat ik in de URL de volgende link krijg te zien: mijnwebsite.nl/blogs. Binnen de map ```blogs``` heb ik een nieuwe map gemaakt genaamd ```[...slug]```. Dit is wanneer je op een blog klikt in de overzichtspagina, dat je de desbetreffende content krijgt te zien. De URL komt er dan als volgt uit te zien: mijnwebsite.nl/blogs/dit-is-de-slug-van-mijn-blog.
 
 Binnen het mapje ```src``` heb ik een map moeten aanmaken genaamd ```components```. Dit is voor de componenten die ik heb moeten maken binnen Storyblok om zo de overzichtspagina en de blogpagina te kunnen bouwen. 
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/7202bfa4-92e6-4361-ba71-837668a115de)
 
+### Storyblok omgeving - Block Library
 Dit is hoe de Storyblok omgeving eruit ziet. Je moet eigenlijk blokken aanmaken voor bepaalde stukken op een pagina, en die voeg je dan uiteindelijk samen. Een goed voorbeeld is zoals dat je lego in elkaar zet, om uiteindelijk tot een geheel te komen. Je ziet bij Type twee dingen staan: Nestable en Content Type. Een Nestable kun je gebruiken voor bijvoorbeeld: Hero, Grid, Section, Chapter, Full Width Image, Slider etc. Een Content type gebruik je voor bijvoorbeeld: Landing pages, Post, Authors, Product, Page, Team Members, FAQ article etc. Je hebt ook een Universal block en die kan gebruikt worden voor een Content Type als een Nestable.
 ![Schermafbeelding 2024-03-14 184549](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/f680fb95-9431-42e7-b9c6-684c68d3d913)
 
+### Storyblok omgeving - Story's
 Dit zijn Story's, dit worden ook wel content entries genoemd. 'Blogs' is de overzichtspagina van alle blogs, en de rest zijn alle blog posts. De blog posts hebben een ander content type dan de 'Blog' pagina. Dit komt doordat we de blog posts in dezelfde categorie moeten gaan zetten, om later in een array alle blog posts op te kunnen slaan.
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/815bf895-4bdf-4041-af60-e8b44ca99bfa)
 
+### Figma ontwerpen
 Dit zijn de ontwerpen wat ik heb gebouwd binnen Sveltekit met Storyblok
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/f561d96d-0b3f-49f9-ac33-9ded73c21ac5)
 
+### Componenten - Card.svelte
 Ik heb totaal vier componenten gecodeerd om deze twee pagina's te kunnen maken. Ik heb eerst een component genaamd Card.svelte gemaakt waar ik de data van het blok/content type 'Blog' ophaal, en laat zien in het kaartje. Hieronder is de code voor Card.svelte:
 ```svelte
 <script>
@@ -61,6 +66,7 @@ Ik heb totaal vier componenten gecodeerd om deze twee pagina's te kunnen maken. 
   </div>
 </article>
 ```
+### AllBlogs.svelte
 Vervolgens heb ik een ander component genaamd AllBlogs.svelte aangemaakt. Hier wordt er een verzoek gemaakt om alle Story's op te halen met het content type 'Blog'. Als alle blogposts zijn opgehaald, dan wordt het vervolgens gerenderd in het Card component waardoor je het overzicht krijgt te zien. De code en het voorbeeld van wat ik heb gemaakt zal ik hieronder plaatsen:
 ```svelte
 <script>
@@ -100,7 +106,9 @@ Vervolgens heb ik een ander component genaamd AllBlogs.svelte aangemaakt. Hier w
 	{/each}
 </section>
 ```
-![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/9ba6fcae-d1c5-4c42-867c-09ee3fcd09e8)
+
+### Wat ik heb gebouwd
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/f63d7cba-a4c7-4546-8d09-ba888607c6bf)
 
 
 ### Daan
