@@ -155,7 +155,7 @@ Vervolgens heb ik een Teaser component gemaakt waar ik dynamisch de tekst van de
 
 ### +layout.svelte
 Ik heb de integratie met Storyblok opgezet en de benodigde functionaliteiten geconfigureerd om content van Storyblok in het Sveltekit project te kunnen gebruiken. Dit heb ik als volgt gedaan:
-```svelte
+```js
 // Importeer de Content types
 import Page from "../components/Storyblok/Page.svelte";
 
@@ -197,7 +197,58 @@ export async function load() {
 }
 
 ```
+### Routes/blogs
+In het mapje blogs heb ik twee bestanden om zo de overzichtspagina van de blogs te kunnen bouwen. Een +page.svelte en een +page.js. In de +page.svelte laadt ik alle data in, dit doe ik als volgt:
+```svelte
+<script>
+	// Importeer Storyblok binnen Sveltekit om de functies te kunnen gebruiken
+	// en content te kunnen integreren 
+	import { onMount } from 'svelte';
+	import { useStoryblokBridge, StoryblokComponent } from '@storyblok/svelte';
+ 
+	// Controleer of er data is, zo ja, maak gebruik van de useStoryblokBridge functie
+	// om content vanuit Storyblok in te laden en te updaten wanneer er wijzigingen zijn.
+	export let data;
+	onMount(() => {
+		if (data.story) {
+			useStoryblokBridge(data.story.id, (newStory) => (data.story = newStory));
+		}
+	});
+</script>
+ 
+<!-- Pas de titel aan op basis van de naam van de Story -->
+<svelte:head>
+  <title>{data.story.name}</title>
+</svelte:head>
 
+<!-- 
+	Er wordt gecheckt of de Story er is, als dat zo is
+	 dan wordt de content van de Story weergegeven door StoryblokComponent 
+-->
+<main>
+	{#if data.story}
+		<StoryblokComponent blok={data.story.content} />
+	{/if}
+</main>
+```
+Met behulp van de +page.js, worden alle Story's opgehaald:
+```js
+// De functie haalt de Story's op vanuit Storyblok en returnt deze
+// om te worden gebruikt binnen Sveltekit
+
+/** @type {import('./$types').PageLoad} */
+export async function load({ parent }) {
+  const { storyblokApi } = await parent();
+  const path = 'cdn/stories/blogs';
+  const dataStory = await storyblokApi.get(path, {
+      version: 'draft'
+  });
+  return {
+      story: dataStory.data.story
+  };
+}
+
+```
 
 ### Daan
 
