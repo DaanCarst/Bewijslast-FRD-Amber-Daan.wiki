@@ -17,7 +17,8 @@ Binnen het mapje ```src``` heb ik een map moeten aanmaken genaamd ```components`
 
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/7202bfa4-92e6-4361-ba71-837668a115de)
 
-Dit is hoe de Storyblok omgeving eruit ziet. Je moet eigenlijk blokken aanmaken voor bepaalde stukken op een pagina, en die voeg je dan uiteindelijk samen. Een goed voorbeeld is eigenlijk zoals dat je lego in elkaar zet, om tot een geheel te komen.
+Dit is hoe de Storyblok omgeving eruit ziet. Je moet eigenlijk blokken aanmaken voor bepaalde stukken op een pagina, en die voeg je dan uiteindelijk samen. Een goed voorbeeld is eigenlijk zoals dat je lego in elkaar zet, om tot een geheel te komen. Je ziet bij Type twee dingen staan: Nestable en Content Type. Een Nestable kun je gebruiken voor bijvoorbeeld: Hero, Grid, Section, Chapter, Full Width Image, Slider etc. Een Content type gebruik je voor bijvoorbeeld: Landing pages, Post, Authors, Product, Page, Team Members, FAQ article etc. Je hebt ook een Universal block en die kan gebruikt worden voor een Content Type als een Nestable.
+
 ![Schermafbeelding 2024-03-14 184549](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/f680fb95-9431-42e7-b9c6-684c68d3d913)
 
 ### Daan
