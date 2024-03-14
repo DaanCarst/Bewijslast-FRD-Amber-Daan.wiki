@@ -11,7 +11,9 @@
 ### Amber:
 Zoals ik had vermeld mocht ik werken aan de nieuwe overzichtspagina voor de blogs en de blogpagina zelf. Hieronder laat ik even de inrichting zien van het project.
 
-Voor het project moest ik een aantal dingen aanmaken. Binnen de map ```routes``` heb ik een map gemaakt genaamd ```blogs```. Dit is zodat ik in de URL de volgende link krijg te zien: mijnwebsite.nl/blogs. Binnen de map ```blogs``` heb ik een nieuwe map gemaakt genaamd ```[...slug]```. Dit is wanneer je op een blog klikt in de overzichtspagina, dat je de desbetreffende content krijgt te zien. 
+Voor het project moest ik een aantal dingen aanmaken. Binnen de map ```routes``` heb ik een map gemaakt genaamd ```blogs```. Dit is zodat ik in de URL de volgende link krijg te zien: mijnwebsite.nl/blogs. Binnen de map ```blogs``` heb ik een nieuwe map gemaakt genaamd ```[...slug]```. Dit is wanneer je op een blog klikt in de overzichtspagina, dat je de desbetreffende content krijgt te zien. De URL komt er dan als volgt uit te zien: mijnwebsite.nl/blogs/dit-is-de-slug-van-mijn-blog.
+
+Binnen het mapje ```src``` heb ik een map moeten aanmaken genaamd ```components```. Dit is voor de componenten die ik heb moeten maken binnen Storyblok om zo de overzichtspagina en de blogpagina te kunnen bouwen. 
 
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/7202bfa4-92e6-4361-ba71-837668a115de)
 
