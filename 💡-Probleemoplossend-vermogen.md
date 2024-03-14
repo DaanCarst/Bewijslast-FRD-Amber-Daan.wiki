@@ -153,7 +153,50 @@ Vervolgens heb ik een Teaser component gemaakt waar ik dynamisch de tekst van de
 ### Wat ik heb gebouwd
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/94ecd064-d78a-43da-9879-b3e7613c7b81)
 
+### +layout.svelte
+Ik heb de integratie met Storyblok opgezet en de benodigde functionaliteiten geconfigureerd om content van Storyblok in het Sveltekit project te kunnen gebruiken. Dit heb ik als volgt gedaan:
+```svelte
+// Importeer de Content types
+import Page from "../components/Storyblok/Page.svelte";
 
+// Importeer de Nestables
+import Teaser from "../components/Storyblok/Teaser.svelte";
+import AllBlogs from "../components/Storyblok/AllBlogs.svelte";
+
+// Importeer Storyblok plugins en functionaliteiten
+import { apiPlugin, storyblokInit, useStoryblokApi } from "@storyblok/svelte";
+
+/** @type {import('./$types').LayoutLoad} */
+// Definieer een async functie genaamd 'load'
+export async function load() {
+    // Initialiseer Storyblok met de vereiste opties
+    storyblokInit({
+        // Specificeer de token voor Storyblok
+        accessToken: "ditisgeheim",
+        // Gebruik de API-plugin van Storyblok
+        use: [apiPlugin],
+        // Definieer de componenten die in Storyblok zijn gedefinieerd
+        components: {
+            page: Page, 
+            teaser: Teaser, 
+            'all-blogs': AllBlogs,
+        },
+        // Opties voor de Storyblok API
+        apiOptions: {
+            region: "eu", // Geef de regio van de API aan (Europa)
+        },
+    });
+
+    // Gebruik de Storyblok API en wacht op de initialisatie
+    let storyblokApi = await useStoryblokApi();
+
+    // Return het Storyblok API-object
+    return {
+        storyblokApi: storyblokApi,
+    };
+}
+
+```
 
 
 ### Daan
