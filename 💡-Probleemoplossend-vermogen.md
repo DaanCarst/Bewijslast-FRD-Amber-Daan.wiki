@@ -250,5 +250,72 @@ export async function load({ parent }) {
 
 ```
 
+### Routes/blogs/[...slug]
+In de blogs map, heb ik nog een map aangemaakt genaamd ```[...slug]```, hier worden de juiste blogposts opgehaald gebasseerd op de slug. Ook in deze map heb ik twee bestanden genaamd +page.svelte en +page.js. In de +page.svelte haal ik de data op, dit gaat als volgt:
+```svelte
+<script>
+    /** @type {import('./$types').PageData} */
+    export let data;
+
+    // Laat het juiste jaartal zien voor de copyright
+    let currentYear = new Date().getFullYear();
+</script>
+<main class="container">
+    <section class="content">
+        <!-- Alle data wordt ingeladen -->
+        <article>
+            <img class="centered-logo" src={data.post.logo} alt={data.post.imageAlt} width="110" height="40">
+            <img class="centered-image" src={data.post.image} alt={data.post.imageAlt} width="800" height="600">
+            <a href="/blogs" class="blog-link">Terug naar het overzicht</a>
+            <h1>{data.post.title}</h1>
+            <p class="blog-date">{data.post.date}</p>
+            <p class="blog-content">{data.post.content}</p>
+            <p class="blog-copyright">Copyright © {currentYear} Future Ready Design</p>
+        </article>
+    </section>
+</main>
+```
+
+In de +page.js wordt er gekeken naar de slug om de juiste data op te halen. Dit heb ik als volgt gedaan:
+```js
+// Haal de Storyblok API op om toegang te krijgen tot de API methoden
+// Haal de specifieke slug uit de parameters en haal de juiste blogpost op via een bepaalde pad
+/** @type {import('./$types').PageLoad} */
+export async function load({ parent, params }) {
+    const { storyblokApi } = await parent();
+    const slug = params.slug;
+    const path = `cdn/stories/blogs/${slug}`;
+    const { data } = await storyblokApi.get(path, {
+        version: 'draft'
+    });
+
+    // Controleren of de benodigde velden aanwezig zijn in de content, zo niet...
+    // Geef dan een waarde van null of een lege string
+    const logo = data.story.content.logo ? data.story.content.logo.filename : null;
+    const image = data.story.content.image ? data.story.content.image.filename : null;
+    const imageAlt = data.story.content.image ? data.story.content.image.alt : '';
+    const date = data.story.content.date ?? '';
+    const link = data.story.content.link?.cached_url ?? '';
+
+    // De code returnt een object met alle waardes van de blogpost
+    return {
+        post: {
+            title: data.story.content.title || `${slug}`,
+            content: data.story.content.content || `${slug}`,
+            logo: logo,
+            image: image,
+            imageAlt: imageAlt,
+            date: date,
+            link: link,
+        }
+    };
+}
+```
+
+### Eindresultaat
+Uiteindelijk heb ik een dynamische blogpagina kunnen maken met Sveltekit & Storyblok, hier zijn een aantal voorbeelden:
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/dbb257a4-1418-492f-aa3c-c80c64eec725)
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/fe34b96a-bb7c-4e7a-87f3-51fca403f3b2)
+
 ### Daan
 
