@@ -14,12 +14,94 @@ Zoals ik had vermeld mocht ik werken aan de nieuwe overzichtspagina voor de blog
 Voor het project moest ik een aantal dingen aanmaken. Binnen de map ```routes``` heb ik een map gemaakt genaamd ```blogs```. Dit is zodat ik in de URL de volgende link krijg te zien: mijnwebsite.nl/blogs. Binnen de map ```blogs``` heb ik een nieuwe map gemaakt genaamd ```[...slug]```. Dit is wanneer je op een blog klikt in de overzichtspagina, dat je de desbetreffende content krijgt te zien. De URL komt er dan als volgt uit te zien: mijnwebsite.nl/blogs/dit-is-de-slug-van-mijn-blog.
 
 Binnen het mapje ```src``` heb ik een map moeten aanmaken genaamd ```components```. Dit is voor de componenten die ik heb moeten maken binnen Storyblok om zo de overzichtspagina en de blogpagina te kunnen bouwen. 
-
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/7202bfa4-92e6-4361-ba71-837668a115de)
 
 Dit is hoe de Storyblok omgeving eruit ziet. Je moet eigenlijk blokken aanmaken voor bepaalde stukken op een pagina, en die voeg je dan uiteindelijk samen. Een goed voorbeeld is zoals dat je lego in elkaar zet, om uiteindelijk tot een geheel te komen. Je ziet bij Type twee dingen staan: Nestable en Content Type. Een Nestable kun je gebruiken voor bijvoorbeeld: Hero, Grid, Section, Chapter, Full Width Image, Slider etc. Een Content type gebruik je voor bijvoorbeeld: Landing pages, Post, Authors, Product, Page, Team Members, FAQ article etc. Je hebt ook een Universal block en die kan gebruikt worden voor een Content Type als een Nestable.
-
 ![Schermafbeelding 2024-03-14 184549](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/f680fb95-9431-42e7-b9c6-684c68d3d913)
+
+Dit zijn Story's, dit worden ook wel content entries genoemd. 'Blogs' is de overzichtspagina van alle blogs, en de rest zijn alle blog posts. De blog posts hebben een ander content type dan de 'Blog' pagina. Dit komt doordat we de blog posts in dezelfde categorie moeten gaan zetten, om later in een array alle blog posts op te kunnen slaan.
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/815bf895-4bdf-4041-af60-e8b44ca99bfa)
+
+Dit zijn de ontwerpen wat ik heb gebouwd binnen Sveltekit met Storyblok
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/f561d96d-0b3f-49f9-ac33-9ded73c21ac5)
+
+Ik heb totaal vier componenten gecodeerd om deze twee pagina's te kunnen maken. Ik heb eerst een component genaamd Card.svelte gemaakt waar ik de data van het blok/content type 'Blog' ophaal, en laat zien in het kaartje. Hieronder is de code voor Card.svelte:
+```svelte
+<script>
+  // Importeer de storyblokEditable functie vanuit de Storyblok package
+  import { storyblokEditable } from '@storyblok/svelte';
+
+  // Definieer variabelen voor de blog en slug
+  export let blog;
+  export let slug;
+</script>
+  
+<article class="center">
+  <!-- Gebruik de storyblokEditable functie om de inhoud van de blog bewerkbaar te maken -->
+  <div class="card" use:storyblokEditable={blog}>
+    <!-- Toon de afbeelding van de blogpost -->
+    <img src={blog.image?.filename} alt={blog.image.alt} width="312" height="180">
+
+    <!-- Toon de titel van de blogpost -->
+    <h2 class="title-card">{blog.title}</h2>
+
+    <!-- Toon de datum van de blogpost -->
+    <p class="date-card">{blog.date}</p>
+
+    <!-- Voeg een link toe naar de blogpost door gebruik te maken van de slug -->
+    <a href="/{slug}" use:storyblokEditable={blog} class="link">
+      <span class="link-content">
+        Kom meer te weten 
+        <svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4.58203 11.5H17.4154" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M11 5.08331L17.4167 11.5L11 17.9166" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+    </a>
+  </div>
+</article>
+```
+Vervolgens heb ik een ander component genaamd AllBlogs.svelte aangemaakt. Hier wordt er een verzoek gemaakt om alle Story's op te halen met het content type 'Blog'. Als alle blogposts zijn opgehaald, dan wordt het vervolgens gerenderd in het Card component waardoor je het overzicht krijgt te zien. De code en het voorbeeld van wat ik heb gemaakt zal ik hieronder plaatsen:
+```svelte
+<script>
+	// Importeer de Card-component
+	import Card from './Card.svelte';
+
+	// Importeer de onMount-functie vanuit Svelte
+	import { onMount } from 'svelte';
+	
+	// Importeer de useStoryblokApi-functie vanuit de Storyblok package
+	import { useStoryblokApi } from '@storyblok/svelte';
+
+	// Maak een lege array aan genaamd 'blog' om de blogposts op te slaan
+	let blog = [];
+
+	// Wanneer het component wordt geladen, voer deze functie uit
+	onMount(async () => {
+		// Gebruik de Storyblok API om data op te halen
+		const storyblokApi = useStoryblokApi();
+		// Maak een verzoek naar Storyblok om de Story's op te halen
+		const { data } = await storyblokApi.get('cdn/stories', {
+			version: 'draft', // Gebruik de draft versie van de Story's
+			starts_with: 'blogs', // Zoek alleen naar de Story's die met 'blogs' beginnen
+			is_startpage: false // Deze Story's zijn niet de startpagina
+		});
+		// Sla de opgehaalde verhalen op in de 'blog' array
+		blog = data.stories;
+	});
+</script>
+
+<section class="container">
+	{#each blog as blog}
+		<article class="article">
+			<!-- Render de Card-component voor elke blogpost -->
+			<Card blog={blog.content} slug={blog.full_slug} />
+		</article>	
+	{/each}
+</section>
+```
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/9ba6fcae-d1c5-4c42-867c-09ee3fcd09e8)
+
 
 ### Daan
 
