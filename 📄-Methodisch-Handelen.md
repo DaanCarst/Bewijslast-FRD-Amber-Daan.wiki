@@ -7,6 +7,11 @@ Wanneer je een ticket af hebt, sleep je je ticket naar 'Waiting for check by Tea
 
 <img width="1280" alt="Schermafbeelding 2024-03-15 203904" src="https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/ea402d88-2684-448d-aa61-8e4a9f06b0b7">
 
+### Voltooide tickets
+Dit zijn mijn voltooide tickets. Mijn taken zijn misschien niet volledig en op volgorde ingericht volgens de development-lifecycle, je ziet wel dat de verschillende fases toch terugkomen. Ik heb niet zelf het ontwerp gemaakt van de nieuwe blog pagina, dus ik moest eigenlijk van de analyse fase (Storyblok documentatie lezen) meteen door naar de bouwfase.
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/6da841ae-bea8-4494-9e4c-5c74cf4f36d9)
+
+
 ### Daan
 
 ## 4.1.2 Combineert principes, standaarden en best-practices op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
