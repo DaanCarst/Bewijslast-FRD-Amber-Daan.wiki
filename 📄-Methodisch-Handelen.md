@@ -8,12 +8,33 @@
 
 ## 4.1.3 Bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
 ### Amber
+### Kiezen juiste framework & headless cms
+
+Mijn stagebedrijf wil een re-design doen van hun huidige website. Dit willen ze doen in een framework en een headless cms, maar ze wisten nog niet welke. Het team had al React & Storyblok in gedachten, maar ik kwam met de suggestie om Sveltekit & Hygraph te gaan kiezen. Hierdoor mocht ik onderzoek gaan doen naar de voordelen en nadelen van React & Sveltekit, en de drie verschillende headless cms; Contentful, Hygraph & Storyblok. Dit heb ik daarna samen doorgenomen met mijn stagebegeleider Robbin. Ik heb hem verteld dat Sveltekit een geschikte keuze is. Future Ready Design is een bedrijf wat toegankelijkheid heel erg belangrijk vindt, en ook andere bedrijven aanmoedigt om dit ook te gaan doen. React heeft een aantal nadelen waardoor ze niet bepaald toegankelijk zijn voor de eindgebruiker. Enkele punten zijn:
+- **Het is geen semantisch correcte code:** Alle code die de componenten creëert die naar de browser
+worden gerenderd, is geschreven in JavaScript-bestanden. Dit betekent dat hele secties HTML-code worden geschreven in bestanden waar ze niet thuishoren. Alleen de kleinste stukjes HTML zijn
+acceptabel in een JavaScript-bestand, wanneer ze worden gebruikt binnen de $.html(); functie van
+jQuery of andere functies die de code uitvoeren.
+
+- **Het voldoet niet aan de standaarden:** Een van de meest basis web standaarden is dat alle
+websites 70-80% van de inhoud op elke pagina correct moeten laden wanneer JavaScript is
+uitgeschakeld. React werkt in JavaScript, wat betekent dat de hele pagina wordt gemaakt via een
+front-end taal. Functies zijn beschikbaar om de initiële paginalading op de server uit te voeren en
+deze naar de browser te sturen, maar alles wat hierna gebeurt, zal niet werken. Dit betekent dat als
+de gebruiker besluit JavaScript uit te schakelen, de site niet correct zal functioneren.
+
+De conclusie is dat React niet past bij en geschikt is voor Future Ready Design, omdat React niet een toegankelijke framework is. FRD wilt juist toegankelijk zijn en dit kunnen ze niet bereiken met React. Dit is de reden waarom ik heb verteld dat Sveltekit een betere keuze is voor FRD.
+
+Het volledig onderzoek over de voordelen en nadelen van Sveltekit & React kun je hier vinden: 
+[Sveltekit-&-React-Onderzoek.pdf](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/files/14619446/Sveltekit-.-React-Onderzoek.pdf)
+
+
 
 ### Daan
-### Sreen reader tests en gebruikers test met Ihab
+### Screenreader tests en gebruikers test met Ihab
 
-Op vrijdag 1 maart heb ik samen met Ihab een gebruikers test gedaan op de nieuwe accessibility pagina van Future Ready Design. Ihab is blind, dus is het voor hem erg lastig om de meeste websites te gebruiken. Daarom zijn wij bij FRD erg druk bezig om websites voor mensen zoals als Ihab beschikbaar te maken. Voor deze website heb ik van tevoren ook veel onderzoek gedaan om oplossingen te vinden op het gebied van screen readers en toegankelijkheid. Ik heb vooral onderzoek gedaan naar verschillende plugins waarmee je meetings in kon plannen. Hier heb ik dan gekeken hoe toegankelijk deze zijn en of ze voor ons bruikbaar zijn. Ik heb testen gedaan op bijvoorbeeld cal.com en calandly, hier kwam ik er dan op uit dat cal.com compleet niet toegankelijk is en dat calandly op zich te doen is. Uiteindelijk kwam ik er op uit dat HubSpot de beste plugin heeft wat betreft toegankelijkheid en bruikbaarheid.
+Op vrijdag 1 maart heb ik samen met Ihab een gebruikers test gedaan op de nieuwe accessibility pagina van Future Ready Design. Ihab is blind, dus is het voor hem erg lastig om de meeste websites te gebruiken. Daarom zijn wij bij FRD erg druk bezig om websites voor mensen zoals als Ihab beschikbaar te maken. Voor deze website heb ik van tevoren ook veel onderzoek gedaan om oplossingen te vinden op het gebied van screen readers en toegankelijkheid. Ik heb vooral onderzoek gedaan naar verschillende plug-ins waarmee je meetings in kon plannen. Hier heb ik dan gekeken hoe toegankelijk deze zijn en of ze voor ons bruikbaar zijn. Ik heb testen gedaan op bijvoorbeeld cal.com en Calandly, hier kwam ik er dan op uit dat cal.com compleet niet toegankelijk is en dat Calandly op zich te doen is. Uiteindelijk kwam ik er op uit dat HubSpot de beste plug-in heeft wat betreft toegankelijkheid en bruikbaarheid.
 
-Na mijn onderzoek hebben wij dan ook veranderingen gemaakt aan de website en hebben wij de HubSpot plugin toegevoegd. Vervolgens was het tijd om met Ihab de test te doen en te kijken of hij er ook prima doorheen komt. De conclusie was dat hij prima door de website heen kwam, behlave op sommige momenten dat de website soms wat lang moest laden en dit niet met een screen reader duidelijk werd. De HubSpot plugin was voor hem uiteindelijk prima te gebruiken en konden we niet tot weinig problemen mee vinden. 
+Na mijn onderzoek hebben wij dan ook veranderingen gemaakt aan de website en hebben wij de HubSpot plug-in toegevoegd. Vervolgens was het tijd om met Ihab de test te doen en te kijken of hij er ook prima doorheen komt. De conclusie was dat hij prima door de website heen kwam, behalve op sommige momenten dat de website soms wat lang moest laden en dit niet met een screen reader duidelijk werd. De HubSpot plug-in was voor hem uiteindelijk prima te gebruiken en konden we niet tot weinig problemen mee vinden. 
 
 De fouten die uit de test kwamen hebben wij vervolgens toegepast op de website zodat wij de website hebben kunnen releasen op 13 maart.
