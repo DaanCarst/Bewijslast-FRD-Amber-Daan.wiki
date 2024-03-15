@@ -1,5 +1,26 @@
 ## 4.4.1 Analyseert een vraag, signaleert knelpunten, kiest onderbouwd oplossingsrichting en valideert resultaten.
 ### Amber
+### Brainstorm sessie
+We hadden een ochtend een brainstorm sessie met zijn vieren over toegankelijkheid. Er kwamen drie vragen over toegankelijkheid en daar hadden we dus max. 2-3 minuten de tijd voor gekregen om te beantwoorden. Per vraag had ik verschillende antwoorden opgeschreven en die hebben we ook met elkaar besproken.
+
+Uiteindelijk moesten we voor de antwoorden die we hebben opgeschreven, een gepaste oplossing verzinnen. Die hebben we eronder opgeschreven in de blauwe post-it note. Nadat iedereen klaar was met de oplossingen opschrijven, hebben we dit gezamenlijk met elkaar besproken. We beste ideeën werden gegeven met een hartje, daarna een ster en daarna een duimpje. 
+
+Mijn stagebegeleider vond het opmerkelijk en zeer waardevol hoe Daan en ik met oplossingen kwamen buiten een digitaal vlak. Als je de oplossingen vergelijkt merk je dat Robbin en Rowin met digitale oplossingen kwamen. 
+
+We hebben uiteindelijk alle 'beste' ideeën opgeschreven (ook in het Figma bestand te zien) en er een poll van gemaakt om te stemmen welke drie we de beste vinden. We moesten van deze drie ideeën een totaaloplossing in 1 zin omschrijven en ontwerpen (ook te zien onder het Figma bestand).
+
+### De problemen
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/9142315c-c565-4f12-a651-cef6e8b6f425)
+
+### Mijn mogelijke oplossingen voor de problemen die ik had opgeschreven
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/29703170-01c6-41ec-9ee1-4d7944096995)
+
+### De gestemde oplossingen die wij het beste vonden, en een totaaloplossing van moesten maken
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/493c5b20-7da0-4a24-9b99-a3e8e42d9010)
+
+### Mijn totaaloplossing
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/37a5fba4-15b0-4b8d-a30d-24d4a4db175f)
+
 ### Daan
 
 ## 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
