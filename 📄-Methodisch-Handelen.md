@@ -5,6 +5,8 @@ Binnen FRD maken we gebruik van een programma genaamd Asana. Hier worden eigenli
 
 Wanneer je een ticket af hebt, sleep je je ticket naar 'Waiting for check by Team Lead'. Je gaat dan samen met het Team Lead van Custom Team zitten en laten zien wat je hebt gemaakt, en hoe. Als dit allemaal gecheckt is dan wordt de ticket naar Done gesleept.
 
+<img width="1280" alt="Schermafbeelding 2024-03-15 203904" src="https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/ea402d88-2684-448d-aa61-8e4a9f06b0b7">
+
 ### Daan
 
 ## 4.1.2 Combineert principes, standaarden en best-practices op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
