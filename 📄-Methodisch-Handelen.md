@@ -1,5 +1,5 @@
-## 4.1.1 Richt projecten efficiënt en effectief in volgens de development-lifecycle en houdt rekening met de beschikbare tijd.
-### Amber
+# 4.1.1 Richt projecten efficiënt en effectief in volgens de development-lifecycle en houdt rekening met de beschikbare tijd.
+## Amber
 ### Asana
 Binnen FRD maken we gebruik van een programma genaamd Asana. Hier worden eigenlijk alle tickets gemaakt voor de projecten. Het takenbord is onderverdeeld in drie verschillende teams; Custom Team, Accessibility Team en Support Team. Ik zit zelf in het Customs Team. Ik werk aan de nieuwe FRD website aan de blog pagina, dus ik heb daar vooral tickets voor gekregen. Voorheen hadden we niet toegevoegd hoeveel tijd een ticket kost, maar dit hebben we nu wel gedaan om een beter overzicht te krijgen. Ook worden er labels toegevoegd aan de tickets. De labels geven aan of de ticket een hoge prioriteit heeft, wat de effort is (low, medium, high), je progressie en hoeveel uur je eraan besteed.
 
