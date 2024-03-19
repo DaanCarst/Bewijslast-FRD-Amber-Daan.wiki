@@ -12,14 +12,14 @@ Dit zijn mijn voltooide tickets. Mijn taken zijn misschien niet volledig en op v
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/6da841ae-bea8-4494-9e4c-5c74cf4f36d9)
 
 
-### Daan
+## Daan
 
-## 4.1.2 Combineert principes, standaarden en best-practices op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
-### Amber
-### Daan
+# 4.1.2 Combineert principes, standaarden en best-practices op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
+## Amber
+## Daan
 
-## 4.1.3 Bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
-### Amber
+# 4.1.3 Bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
+## Amber
 ### Kiezen juiste framework & headless cms
 
 Mijn stagebedrijf wil een re-design doen van hun huidige website. Dit willen ze doen in een framework en een headless cms, maar ze wisten nog niet welke. Het team had al React & Storyblok in gedachten, maar ik kwam met de suggestie om Sveltekit & Hygraph te gaan kiezen. Hierdoor mocht ik onderzoek gaan doen naar de voordelen en nadelen van React & Sveltekit, en de drie verschillende headless cms; Contentful, Hygraph & Storyblok. Dit heb ik daarna samen doorgenomen met mijn stagebegeleider Robbin. Ik heb hem verteld dat Sveltekit een geschikte keuze is. Future Ready Design is een bedrijf wat toegankelijkheid heel erg belangrijk vindt, en ook andere bedrijven aanmoedigt om dit ook te gaan doen. React heeft een aantal nadelen waardoor ze niet bepaald toegankelijk zijn voor de eindgebruiker. Enkele punten zijn:
@@ -42,7 +42,7 @@ Het volledig onderzoek over de voordelen en nadelen van Sveltekit & React kun je
 
 
 
-### Daan
+## Daan
 ### Screenreader tests en gebruikers test met Ihab
 
 Op vrijdag 1 maart heb ik samen met Ihab een gebruikers test gedaan op de nieuwe accessibility pagina van Future Ready Design. Ihab is blind, dus is het voor hem erg lastig om de meeste websites te gebruiken. Daarom zijn wij bij FRD erg druk bezig om websites voor mensen zoals als Ihab beschikbaar te maken. Voor deze website heb ik van tevoren ook veel onderzoek gedaan om oplossingen te vinden op het gebied van screen readers en toegankelijkheid. Ik heb vooral onderzoek gedaan naar verschillende plug-ins waarmee je meetings in kon plannen. Hier heb ik dan gekeken hoe toegankelijk deze zijn en of ze voor ons bruikbaar zijn. Ik heb testen gedaan op bijvoorbeeld cal.com en Calandly, hier kwam ik er dan op uit dat cal.com compleet niet toegankelijk is en dat Calandly op zich te doen is. Uiteindelijk kwam ik er op uit dat HubSpot de beste plug-in heeft wat betreft toegankelijkheid en bruikbaarheid.
