@@ -13,6 +13,10 @@ Dit zijn mijn voltooide tickets. Mijn taken zijn misschien niet volledig en op v
 
 
 ## Daan
+### Asana
+
+Bij FRD maken wij gebruik van Asana. Asana kan je gebruiken om taken uit te delen naar mensen binnen je team, Asana lijkt ook heel erg op github projects dat wij voor school gebruiken. Met asana kan je dan dus makkelijk een bord aan maken en bekijken. Wij houden hier bijvoorbeeld ook gemakkelijk mee bij hoelang wij denken bezig te zijn met een opdracht, wanneer het af zou moeten zijn en hoe hoog de prioriteit. Bij FRD hebben wij nu 3 borden staan voor alle teams, namelijk accessibility, customs en support. Ik ben voornamelijk bezig geweest in het accessibility team, maar ik heb ook meerdere tickets gehad in het customs team. Hieronder heb ik een foto geplaatst van hoe het team bord eruit ziet van het accessibility team. Dit bord gaat niet via de DLC, dus moet ik zelf bij houden in welke fase het zit. In de foto zit dan bijvoorbeeld de ticket dat ik een website moet testen op toegankelijkheid, dit behoort dan natuurlijk in de test fase van dit project. Ook staat hier een ticket over het bespreken van verdere mogelijkheden wat betreft een dashboard, dit hoort dan weer in de analyse fase.
+<img width="1280" alt="Schermafbeelding 2024-03-15 203904" src="https://cdn.discordapp.com/attachments/793090681010257933/1219654019824226395/image.png?ex=660c1652&is=65f9a152&hm=032d021da3e677501c8a94da57ee652c8aad0a92d36c6bdc4d818f1871a22568&">
 
 # 4.1.2 Combineert principes, standaarden en best-practices op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
 ## Amber
