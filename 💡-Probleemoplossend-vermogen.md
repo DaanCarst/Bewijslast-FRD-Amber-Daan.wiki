@@ -26,10 +26,23 @@ We hebben uiteindelijk alle 'beste' ideeën opgeschreven (ook in het Figma besta
 ## 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 ### Amber
 ### Ontwerpen nieuwe contact/helpdesk pagina Crelo
+Ik heb een nieuwe taak gekregen, en dat is een contact/helpdesk pagina creëren voor de Crelo website. Crelo is een applicatie voor scholen wat een eenvoudige manier moet bieden voor scholen in het PO, VO en MBO om de ontwikkeling van leervaardigheden van leerlingen zowel op individueel als klasniveau te meten. Als je erover wilt lezen, kun je dat hier vinden: [Crelo Learning](https://crelolearning.nl/). Het idee is dat ik een supportpagina (helpdesk) ga ontwerpen en ontwikkelen voor Crelolearning.nl. Hierop kun je een contactformulier invullen, een FAQ bekijken en mogelijk ook een chatfunctie gebruiken.
+
+Ik moest beginnen met bench-marken. Dit is een term waar ik nooit eerder van heb gehoord, maar frequent hebben gebruikt tijdens de CMD opleiding. Het houdt dus in dat je inspiratie op gaat doen op het web, deze inspiratie verzameld om zo een wireframe op te kunnen zetten. Nadat ik had gebench-marked, ben ik door gegaan met het schrijven van user-jobs. Ook dit is een term waar ik niet van heb gehoord. Het houdt dus in dat je de doelen van de gebruiker opschrijft, die de helpdesk pagina wilt gaan gebruiken. Deze twee dingen heb ik eerst gedaan voordat ik een ontwerp ging uitschetsen. Die kun je hieronder vinden:
+
+### Benchmark & User jobs
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/cb3e091e-501c-4f66-a8d8-7bb39cd6a79d)
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/e3a034de-c827-4a97-9a03-6e4edc95fb0d)
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/e4923dd3-4324-4d68-b6d5-ffb52a777293)
+
+### Wireframes
+Dit zijn uiteindelijk de twee wireframes die ik heb gemaakt. Het officiële ontwerp krijgt de huisstijl van Crelo, dit is nu om te kijken of het ontwerp logisch is, of het goed is en of het ook past bij Crelo. De wireframes kun je hieronder vinden:
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/65ac7bc9-c930-4a80-950d-65773e3fca34)
+
+### Officieel ontwerp
 
 
 ### Daan
-
 
 ## 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
 ### Amber:
