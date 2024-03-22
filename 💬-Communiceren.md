@@ -19,6 +19,15 @@ Er miste wel een paar belangrijke componenten aan het formulier zoals de naam en
 Dit is de footer wat ik heb mogen re-designen voor een van de klanten van Future Ready Design. Ik heb hier drie ontwerpen gemaakt en uiteindelijk besproken samen met mijn collega Yunus. Hij is de Lead UI/UX-designer binnen het bedrijf.
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/af27a077-71bb-491c-9e72-1c43ad2e8393)
 
+## Overtuiging Sveltekit kiezen
+Mijn stagebedrijf heeft nog niet gebruik gemaakt van een framework of headless cms. Ze hebben de meeste projecten gemaakt in Wordpress en andere low-code programma's maar wilden voor hun eigen website gebruik maken van een framework en headless cms. Mijn stagebegeleider zat te twijfelen tussen een aantal frameworks en headless cms. Ik vertelde dat Sveltekit een heel fijn framework is, maar er waren nog beetje twijfels. Dus ik moest een onderzoek doen naar de voordelen en nadelen van Sveltekit & React. Dit kun je hier lezen: [Sveltekit-&-React-Onderzoek.pdf](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/files/14720268/Sveltekit-.-React-Onderzoek.pdf). Ik ben uiteindelijk gaan zitten met mijn stagebegeleider en heb de voordelen en nadelen met hem besproken. Aangezien Future Ready Design toegankelijk heel erg belangrijk vind, heb ik hem eerlijk verteld dat React niet echt een framework is, maar een library, en om het te laten werken, JavaScript nodig heeft. Als er een gebruiker is die geen JavaScript kan runnen, dan werkt de gehele website niet. Dit is niet toegankelijk want je beperkt jezelf tot een aantal bepaalde gebruikers. Daarnaast kan je met de library geen semantische code scrijven, wat de toegankelijkheid ook sterk verminderd. 
+
+Ik heb eerlijk verteld dat Sveltekit nieuw is en er daarom twijfels kunnen ontstaan, maar het een snel groeiend framework is wat veel potentie heeft voor de toekomst. En het is makkelijk te gebruiken. Nadat ik mijn stagebegeleider dit allemaal heb verteld, was hij overtuigd om voor Sveltekit te gaan. 
+
+### Bewijs dat we werken in Sveltekit
+<img width="228" alt="image" src="https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/af904e63-a456-460f-bc8c-94e75714ad08">
+
+
 ### Daan
 
 ## 4.3.3 Documenteert op professionele wijze en bespreekt voortgang met belanghebbenden.
