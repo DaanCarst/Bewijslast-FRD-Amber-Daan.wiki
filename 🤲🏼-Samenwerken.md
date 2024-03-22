@@ -12,6 +12,9 @@ Dit zijn de post-it notes wat we hebben geschreven:<br>
 
 ## 4.2.2 Draagt verantwoording voor eigen en teamresultaten en stuurt verwachtingen van belanghebbenden.
 ### Amber
+### Nieuwe FRD website
+Zoals ik eerder heb vermeld, wilt mijn stagebedrijf een nieuwe re-design van hun website. Ze hebben al een ontwerp gemaakt voor een specifieke pagina, en dat is de blog pagina. Hier mocht ik aan gaan werken. Ik liep hier tegen een aantal dingen en dat was het leren van Storyblok. Het had voor mijn gevoel best een grote leercurve. Daarnaast moest ik ervoor zorgen dat de blogs natuurlijk dynamic routing hebben. Dit vond ik erg lastig. FRD wilde dit wel echt gefikst hebben omdat ze ook een projecten pagina willen maken, dus als ik de dynamic routing eenmaal door had, kon dit ook gebruikt worden voor de projecten pagina als iemand anders van het team hiermee aan de slag zou gaan. 
+
 ### Daan
 
 ## 4.2.3 Houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen.
