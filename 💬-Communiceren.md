@@ -19,7 +19,7 @@ Er miste wel een paar belangrijke componenten aan het formulier zoals de naam en
 Dit is de footer wat ik heb mogen re-designen voor een van de klanten van Future Ready Design. Ik heb hier drie ontwerpen gemaakt en uiteindelijk besproken samen met mijn collega Yunus. Hij is de Lead UI/UX-designer binnen het bedrijf.
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/af27a077-71bb-491c-9e72-1c43ad2e8393)
 
-## Overtuiging Sveltekit kiezen
+### Overtuiging Sveltekit kiezen
 Mijn stagebedrijf heeft nog niet gebruik gemaakt van een framework of headless cms. Ze hebben de meeste projecten gemaakt in Wordpress en andere low-code programma's maar wilden voor hun eigen website gebruik maken van een framework en headless cms. Mijn stagebegeleider zat te twijfelen tussen een aantal frameworks en headless cms. Ik vertelde dat Sveltekit een heel fijn framework is, maar er waren nog beetje twijfels. Dus ik moest een onderzoek doen naar de voordelen en nadelen van Sveltekit & React. Dit kun je hier lezen: [Sveltekit-&-React-Onderzoek.pdf](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/files/14720268/Sveltekit-.-React-Onderzoek.pdf). Ik ben uiteindelijk gaan zitten met mijn stagebegeleider en heb de voordelen en nadelen met hem besproken. Aangezien Future Ready Design toegankelijk heel erg belangrijk vind, heb ik hem eerlijk verteld dat React niet echt een framework is, maar een library, en om het te laten werken, JavaScript nodig heeft. Als er een gebruiker is die geen JavaScript kan runnen, dan werkt de gehele website niet. Dit is niet toegankelijk want je beperkt jezelf tot een aantal bepaalde gebruikers. Daarnaast kan je met de library geen semantische code scrijven, wat de toegankelijkheid ook sterk verminderd. 
 
 Ik heb eerlijk verteld dat Sveltekit nieuw is en er daarom twijfels kunnen ontstaan, maar het een snel groeiend framework is wat veel potentie heeft voor de toekomst. En het is makkelijk te gebruiken. Nadat ik mijn stagebegeleider dit allemaal heb verteld, was hij overtuigd om voor Sveltekit te gaan. 
@@ -32,4 +32,12 @@ Ik heb eerlijk verteld dat Sveltekit nieuw is en er daarom twijfels kunnen ontst
 
 ## 4.3.3 Documenteert op professionele wijze en bespreekt voortgang met belanghebbenden.
 ### Amber
+### Onderzoek Framework & Headless CMS
+Voor mijn stagebegeleider heb ik heel wat onderzoek moeten doen de eerste week. Zoals eerder vermeld wist hij namelijk niet welke framework of headless cms hij wilde hebben. Hiervoor heb ik onderzoek gedaan naar een aantal verschillende headless cms (Contentful, Strapi, Storyblok & Hygraph). Hier heb ik eigenlijk de verschillen tussen elk headless cms genoteerd en ook de prijsklasses ervan. Zo kon ik samen met mijn stagebegeleider sparren over welke de beste keuze is voor de nieuwe FRD website. Ook wist hij niet welk framework en twijfelde dus tussen React & Sveltekit omdat React heel vaak wordt gebruikt en Sveltekit nog net nieuw is. Ook door mijn documentatie en onderzoek heb ik hem kunnen overtuigen om toch voor Sveltekit te gaan. Als headless cms had hij Storyblok in gedachte, ook hier moest ik een onderzoek naar gaan doen om aan hem te laten zien hoe Storyblok werkt. Als ik klaar was met mijn onderzoek, besprak ik altijd de belangrijkste punten met mijn stagebegeleider.
+
+Je kunt de documenten wat ik heb geschreven hier vinden:
+- [Headless-CMS-Onderzoek.pdf](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/files/14720498/Headless-CMS-Onderzoek.pdf)
+- [Sveltekit-&-React-Onderzoek.pdf](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/files/14720500/Sveltekit-.-React-Onderzoek.pdf)
+- [Demo Storyblok.pdf](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/files/14720502/Demo.Storyblok.pdf)
+
 ### Daan
