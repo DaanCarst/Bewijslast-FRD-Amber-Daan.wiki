@@ -44,8 +44,31 @@ Je kunt de documenten wat ik heb geschreven hier vinden:
 ### accessibility tests
 Voor Future Ready Design heb ik op het begin van mijn stage onderzoek gedaan naar verschillende plugins waarmee je gemakkelijk een meeting mee in kan plannen in google meets. Een veel voorkomend probleem met deze plugins is dat ze helemaal niet toegankelijk zijn wat er dan weer voor zou kunnen zorgen dat het je website naar beneden haalt en de hele WCAG score kan verpesten.
 
-Ik ben begonnen met het testen van cal.com
+### cal.com
+Ik ben begonnen met het testen van cal.com, hier bij kwam ik er echt heel snel achter dat het helemaal niet toegankelijk is. Met een screen reader kwam je er bijvoorbeeld lastig tot niet door heen. Er waren dus heel veel punten wat dit een slechte optie maken zoals.
+1. Als de screen reader bij het mail adres en telefoon nummer komt verteld de reader dat het een link is in plaats van een mail adres of telefoon nummer.
+2. Als tabbed naar de button in de agenda waar mee je selecteert in welke tijdzone je zit verteld de reader iets heel anders in plaats van er in de button staat en wat je hiermee kan.
+3. Als je met de reader op de complete sectie klikt, slaat de reader de agenda over.
+4. Wanneer je door de agenda heen gaat maakt de screenreader niet duidelijk dat je op de agenda bezig bent.
+5. Als je op de buttons komt van 24u om de manier te veranderen van hoe de tijd leest verteld de screen reader alleen dat het 12 uur in de avond is, in plaats van wat je met deze button kan.
+6. In het formulier staat een form waarmee je extra notities kunt toevoegen, de reader maakt niet duidelijk wat je met dit veld kan en waar het voor is.
+7. De buttons die boven de agenda worden die gebruikt worden om door de maanden heen te gaan, worden niet duidelijk met de screen reader.
+8. Als er iets fout gaat in het formulier word het niet duidelijk met de screen reader.
+9. Als je binnen de agenda op de datums terecht komt verteld de reader alleen het nummer dat er staat maar niet dat het een datum is.
+10. Op het moment dat de afspraak is gemaakt krijg je een pagina waar de resultaten en dus de afspraak staan, op deze pagina werkt de screen reader helemaal niet.
+11. Als je probeert een gast toe te voegen verteld de screen reader bijna het zelfde als bij het veld om je eigen e-mail toe te voegen. Dit kan een beetje onduidelijk zijn voor als je soms terug gaat door het formulier zelf.
+12. Bij de knop om iemand te verwijderen bij de gasten verteld de reader alleen dat het een button is, maar niet wat je hiermee kan.
 
+Cal.com had dan niet veel goede punten maar ik had er wel een paar kunnen vinden.
+1. Je kan hier duidelijk zien bij wie je een afspraak maakt omdat je meteen over de gegevens van dit persoon heen gaat.
+2. In het formulier is het duidelijk wat je waar moet invullen (dit geld niet voor het vakje waar je aanvullende notities kunt meegeven, deze is nog steeds niet duidelijk met een reader.
+3. In tegenstelling tot calendly is het erg gemakkelijk om door de website heen te tabben/door heen te gaan.
+
+
+<img width="500" alt="image" src="https://cdn.discordapp.com/attachments/793090681010257933/1220704334350778450/853D88E1-EE10-4E64-B6C3-EDA8A1C9A712.png?ex=660fe880&is=65fd7380&hm=ad581c15b60bbc467ecacbb6660b2b734dcec6d5b54fcb7c5962e1d9509fe886&">
+
+
+### Calandly
 Vervolgens heb ik een test gedaan op Calendly. Ik kwam er vrij snel al achter dat calendly een veel betere oplossing was dan cal.com, dit kwam omdat je bij calandly met een screen reader alleen al veel meer feedback krijgt van wat je aan het doen bent. Een paar plus punten die ik uit calandly heb gehaald zijn als volgt
 1. In tegenstelling tot cal.com word in deze kalander door de screen reader wel duidelijk in welke maand je zit en op welke dag je een afspraak zou kunnen inplannen.
 2. In tegenstelling tot cal.com kan je hier wel gemakkelijk de tijdzone aanpassen als je door heen tabbed en met een screen reader bezig bent.
@@ -60,3 +83,16 @@ Ook heb ik gekeken naar een paar van de min punten bij calandly.
 6. Als je een button aanklikt om een tijd te selecteren verteld de screen reader dat de button disabled is, dit komt denk ik omdat deze standaard op enabled staan. Als je er dan op klikt en hoort dat de knop disabled is kan je in de war raken.
 
 <img width="500" alt="image" src="https://cdn.discordapp.com/attachments/793090681010257933/1220702287727558676/image.png?ex=660fe698&is=65fd7198&hm=f961c665f7f0afbc5485014e94fca593b417550df30f61a05ad7ec047c6362ca&">
+
+### HubSpot
+Uiteindelijk hadden wij nog een planner gevonden die ik zou kunnen testen, namelijk HubSpot. Hubspot wordt binnen het bedrijf al gebruikt voor andere dingen zoals het bij houden van e-mails. Hubspot was dan dus ook een goeie optie voor wat betreft mogelijke kosten. Bij Hubspot kwam ik er dan al heel erg snel achter dat het dan ook de beste optie voor ons was, dit was eigenlijk de enige versie die makkelijk te doen was met een screen reader. Ik heb dan ook een paar van de goed punten genoteerd.
+1. Bij dit formulier kan je ook veranderen hoelang je denkt dat de meeting zou kunnen gaan duren, je kan hier kiezen uit 15, 30 of 60 minuten. Als je hier met een screen reader naar toe gaat en een optie selecteert word duidelijk verteld wat je net hebt veranderd en wat deze optie op de website veranderd.
+2. Als je over de button heen gaat om de tijdzone te veranderen is er een erg duidelijke uitleg van wat je precies met deze knop zou kunnen en wat deze knop voor nu geselecteerd heeft staan.
+3. Als je naar de volgende pagina gaat waar je je eigen gegevens moet opgeven, begint de screen reader met een duidelijk uitleg van wat je op deze pagina kan doen en waar deze voor is.
+4. Op de tweede pagina is er een knop waarmee je terug kan naar de vorige pagina om veranderingen te maken aan de afspraak die je eerder heb gemaakt. Als je hier over heen komt krijg je een duidelijke uitleg van wat je met deze knop kan en waar je naar toe word gestuurd.
+5. Als er iet moet laden verteld de screen reader duidelijk dat de pagina nu nog aan het laden is.
+
+
+### Conclusie
+De conclusie was voor ons dan uiteindelijk om ook verder te gaan met Hubspot inplaats van cal.com, dit is vooral omdat Hubspot een stuk toegankelijker is en wij er ook nog is geld mee besparen.
+
