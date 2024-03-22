@@ -25,6 +25,9 @@ We hebben uiteindelijk alle 'beste' ideeën opgeschreven (ook in het Figma besta
 
 ## 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 ### Amber
+### Ontwerpen nieuwe contact/helpdesk pagina Crelo
+
+
 ### Daan
 
 
