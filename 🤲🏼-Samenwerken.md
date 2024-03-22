@@ -15,6 +15,11 @@ Dit zijn de post-it notes wat we hebben geschreven:<br>
 ### Nieuwe FRD website
 Zoals ik eerder heb vermeld, wilt mijn stagebedrijf een nieuwe re-design van hun website. Ze hebben al een ontwerp gemaakt voor een specifieke pagina, en dat is de blog pagina. Hier mocht ik aan gaan werken. Ik liep hier tegen een aantal dingen en dat was het leren van Storyblok. Het had voor mijn gevoel best een grote leercurve. Daarnaast moest ik ervoor zorgen dat de blogs natuurlijk dynamic routing hebben. Dit vond ik erg lastig. FRD wilde dit wel echt gefikst hebben omdat ze ook een projecten pagina willen maken, dus als ik de dynamic routing eenmaal door had, kon dit ook gebruikt worden voor de projecten pagina als iemand anders van het team hiermee aan de slag zou gaan. 
 
+Elke maandag ouden we een weekly stand-up om te checken wat iedereen vorige week heeft gedaan, waar je deze week mee aan de slag gaat en hoe je er momenteel voor staat. Ik heb eerlijk verteld dat Storyblok een flinke leercurve heeft en ik bezig ben om de documentatie te lezen en wat onderzoek ernaar te gaan doen. Dit is niet alleen voor mezelf maar zodat ik ook later aan het team kan uitleggen hoe Storyblok werkt als we gezamenlijk gaan werken met Storyblok voor de nieuwe FRD website. Ook heb ik eerlijk verteld dat ik echt moeite heb met de dynamic routing van de blogs, omdat er naar de slug gekeken moet worden om de juiste data op te kunnen halen. Mijn stagebegeleider nam dit ook niet verkeerd op en zei dat als het echt niet lukt, we even gaan kijken of er iemand is die ze kennen die met Storyblok heeft gewerkt zodat hij kan bijspringen. Uiteindelijk is het me toch gelukt om de dynamic routing werkend te krijgen, en kunnen we deze code ook weer voor de toekomst gebruiken voor andere pagina's waar het team aan gaat werken.
+
+### Blogpagina wat ik had gemaakt:
+![Blogpagina-uitkomst](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/8aad3182-d0d1-42a4-a208-48fbf6fab5f9)
+
 ### Daan
 
 ## 4.2.3 Houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen.
