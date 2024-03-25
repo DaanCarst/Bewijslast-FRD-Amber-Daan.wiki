@@ -97,4 +97,5 @@ function applySettings() {
             closeCookiePopup();
         }
 ```
-
+### Delen met de andere developers
+Vervolgens heb ik mijn nieuwe bevindingen gedeeld binnen mijn team, Dit heb ik gedaan door regelmatig een check in te doen zodat ik heb kunnen laten zien wat ik heb gedaan, en nog belangrijker hoe ik het heb gedaan.
