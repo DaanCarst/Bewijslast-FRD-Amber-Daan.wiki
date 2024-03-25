@@ -20,5 +20,81 @@ Ik ben begonnen door onderzoek te doen naar de rechten achter cookie meldingen o
 In dit onderzoek heb ik ook gekeken naar verschillende manieren om een cookie melding te maken. Dit heb ik vooral gedaan omdat ik dit nog nooit eerder had gedaan en werkelijk waar geen idee heb hoe dit zou moeten en hoelang ik hiermee bezig zou zijn. Dit heb ik vervolgens opgelost door een beetje te testen met chatGPT.
 
 ### Coderen
-Vervolgens ben ik begonnen met het coderen van die cookie melding. Hier heb ik dan dus vooral gelet op of de melding toegankelijk kan blijven.
+Vervolgens ben ik begonnen met het coderen van die cookie melding. Hier heb ik dan dus vooral gelet op of de melding toegankelijk kan blijven. Hieronder staan dan een paar voorbeelde van hoe ik regels 2.1.1 en 4.1.2 heb toegepast. Dit heb ik dus gedaan door mee te geven wat welke button en wat voor type het input veld is.
+```HTML
+<label>
+   <input type="checkbox" id="analyticsCheckbox"> Enable Analytics
+</label>
+
+<button class="accept-deny-button" onclick="acceptCookies()">Alle cookies accepteren</button>
+<button class="accept-deny-button" onclick="declineCookies()">Alles afwijzen</button>
+<button class="settings-button" onclick="toggleSettings()">Cookie-instellingen</button>
+```
+
+Hieronder staat een stukje van de JS die ik gebruikt heb om een daadwerkelijke cookie achtertelaten. Hiervoor heb ik dit nog nooit gedaan dus had ik hier echt nog wel aardig wat moeite mee om dit allemaal werkend te krijgen en dat je daadwerkelijk iets meegeeft aan de browser. wat ook te zien is in deze code is dat de cookie geldig is voor 1 jaar, dit is de maximum tijd dat een cookie geldig mag zijn.
+```JS
+function setCookie(name, value, days) {
+            var expires = "";
+            if (days) {
+                var date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                expires = "; expires=" + date.toUTCString();
+            }
+            document.cookie = name + "=" + (value || "") + expires + "; path=/";
+        }
+
+        function getCookie(name) {
+            var nameEQ = name + "=";
+            var ca = document.cookie.split(';');
+            for (var i = 0; i < ca.length; i++) {
+                var c = ca[i];
+                while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+                if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+            }
+            return null;
+        }
+
+        function deleteCookie(name) {
+            document.cookie = name + '=; Max-Age=-99999999;';
+        }
+
+        function checkCookies() {
+            var analyticsCookie = getCookie("analytics");
+            var preferencesCookie = getCookie("preferences");
+
+            if (analyticsCookie === "enabled") {
+                document.getElementById("analyticsCheckbox").checked = true;
+            }
+
+            if (preferencesCookie === "enabled") {
+                document.getElementById("preferencesCheckbox").checked = true;
+            }
+        }
+```
+
+Hieronder staat een stukje JS van de code voor de instellingen van de cookies, wat hier eigenlijk gebeurd is dat je een setting kan kiezen en de browser door middel van de cookie kan onthouden welke je heb aangeklikt en welke je hebt uit gezet.
+```JS
+function applySettings() {
+            var analyticsCheckbox = document.getElementById('analyticsCheckbox');
+            var preferencesCheckbox = document.getElementById('preferencesCheckbox');
+
+            if (analyticsCheckbox.checked) {
+                // Code to set analytics cookie
+                setCookie("analytics", "enabled", 365);
+            } else {
+                // Code to remove analytics cookie
+                deleteCookie("analytics");
+            }
+
+            if (preferencesCheckbox.checked) {
+                // Code to set preferences cookie
+                setCookie("preferences", "enabled", 365);
+            } else {
+                // Code to remove preferences cookie
+                deleteCookie("preferences");
+            }
+
+            closeCookiePopup();
+        }
+```
 
