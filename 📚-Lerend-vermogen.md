@@ -98,4 +98,4 @@ function applySettings() {
         }
 ```
 ### Delen met de andere developers
-Vervolgens heb ik mijn nieuwe bevindingen gedeeld binnen mijn team, Dit heb ik gedaan door regelmatig een check in te doen zodat ik heb kunnen laten zien wat ik heb gedaan, en nog belangrijker hoe ik het heb gedaan.
+Vervolgens heb ik mijn nieuwe bevindingen gedeeld binnen mijn team, Dit heb ik gedaan door regelmatig een check in te doen zodat ik heb kunnen laten zien wat ik heb gedaan, en nog belangrijker hoe ik het heb gedaan. Hun hebben mij hier vervolgens met hun kennis feedback mee kunnen geven, hiermee ben ik dan vervolgens verder gegaan en heb dit toegepast.
