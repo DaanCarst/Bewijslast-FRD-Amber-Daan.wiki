@@ -5,6 +5,11 @@ Elke maandag heb ik samen met het team een weekly stand-up. Hier bespreken we ei
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/c6d7c8a3-773d-4d98-9a45-0268d12f9acf)
 
 ## Daan
+Elke maandag beginnen wij met een weekly stand-up, hierin vertellen wij dan vooral wat wij vorige week hebben gedaan en wat wij komende week van plan zijn om te doen. Vervolgens zijn de meetings van aparte teams, ik zelf zit dan het in customs team en in het accessibility team. Het customs team heeft elke maandag een meeting, maar het acessbility team heeft 1x in de 2 weken een moment dat wij samenkomen. Tijdens de customs meeting gaan wij door ons Asana bord, hierin staan allemaal taken waar wij mee bezig zijn, dit lijkt heel erg op een github projects bord. In deze meeting gaan wij dan langs alle tickets om te kijken wat de voortgang hier is. Als ik aan de beurt ben met een ticket van mij vertel ik wat ik er op dat moment nog voor heb gedaan en hoe ik dit af ga maken. Als ik niet aan de beurt ben luister ik naar wat andere hebben gedaan en spring ik in als het over iets gaat waar ik ook aan gewerkt heb.
+
+De meetings van het accessibility team werken net wat anders, deze zijn meestal elke andere maandag op het einde van de dag. Tijdens de accessibility meeting hebben wij het meer over een project dat ik ben opgestart, dit komt vooral omdat er niet veel mensen in dit team zitten, en ik nu het enig lopende project hier binnen aan het doen ben.
+
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/c6d7c8a3-773d-4d98-9a45-0268d12f9acf)
 
 # 4.3.2 Presenteert en onderbouwt op overtuigende wijze ontwerpkeuzes, eigen ideeën en producten passend bij het publiek.
 ## Amber
