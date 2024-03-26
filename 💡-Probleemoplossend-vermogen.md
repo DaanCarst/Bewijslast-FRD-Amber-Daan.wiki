@@ -39,8 +39,13 @@ Ik moest beginnen met bench-marken. Dit is een term waar ik nooit eerder van heb
 Dit zijn uiteindelijk de twee wireframes die ik heb gemaakt. Het officiële ontwerp krijgt de huisstijl van Crelo, dit is nu om te kijken of het ontwerp logisch is, of het goed is en of het ook past bij Crelo. De wireframes kun je hieronder vinden:
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/65ac7bc9-c930-4a80-950d-65773e3fca34)
 
-### Officieel ontwerp
+### Hi-Fi ontwerp
+Ik heb samen met mijn stagebegeleider gezeten en feedback gevraagd over mijn wireframes. Hij had enkele dingen om op aan te merken. De helpdesk is alleen voor mensen die al klant zijn. Dus een navigatie is niet nodig, de chat functie is voor veel later en nog niet van toepassing, de veelgestelde vragen zien er netter uit als je het kan in en uitklappen en het contact formulier is veel te lang waardoor gebruikers snel geneigd zijn om het formulier niet meer in te vullen. Ik heb al deze feedback verwerkt en tot een nieuw ontwerp gekomen, in de huisstijl van Crelo. Zie hieronder:<br>
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/56212d3b-477a-4c2f-ad0b-d83721c7d3b7)
 
+### Pagina ontwikkelen in Wordpress (Elementor)
+Ik mag mijn ontwerp uiteindelijk gaan ontwikkelen binnen Wordpress met Elementor. Ik mocht hier al eerder een beetje mee werken, maar nu mag ik volledig duiken in Wordpress. Het staat al vast dat ik de pagina mag gaan bouwen, maar wanneer het bouwen start is nog niet duidelijk. Zie hieronder: 
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/d0449612-0a13-42a8-afd0-37f788123a70)
 
 ### Daan
 
