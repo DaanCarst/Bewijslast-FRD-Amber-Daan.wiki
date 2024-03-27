@@ -24,4 +24,4 @@ Elke maandag ouden we een weekly stand-up om te checken wat iedereen vorige week
 
 ## 4.2.3 Houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen.
 ### Amber
-### Daan
+### Daan 4.2.3
