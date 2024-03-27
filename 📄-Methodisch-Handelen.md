@@ -20,7 +20,102 @@ Bij FRD maken wij gebruik van Asana. Asana kan je gebruiken om taken uit te dele
 
 # 4.1.2 Combineert principes, standaarden en best-practices op het gebied van frontend design en development en zet deze flexibel en onderbouwd in om een passende oplossing voor een opdrachtgever te realiseren.
 ## Amber
-## Daan
+
+## Daan 4.1.2
+
+### Cookiemelding
+Een van mijn eerste projecten bij FRD was het maken van een cookie melding, met deze cookie meldingen zou je de cookies op een website aan moeten kunnen zetten, uit moeten kunnen zetten en de instellingen mee aan kunnen passen. Wat ook nog een erg belangrijk punt was is dat deze melding volledig toegankelijk zou moeten zijn.
+
+### Onderzoek
+Ik ben begonnen door onderzoek te doen naar de rechten achter cookie meldingen om te kijken waar aan ze zouden moeten voldoen, en om te zien wat ik dan wel en niet zou kunnen doen. Ook ben ik hier gaan kijken naar verschillende regels in de WCAG waar ik op zou moeten letten, zoals 1.4.3 of 1.4.11, deze regels gaan er eigenlijk om dat de contrast moet kloppen en alles leesbaar zou moeten zijn. Wat ook nog belangrijk regels zijn waarop ik moet letten zijn 2.1.1 en 4.1.2, Met deze regels moet je vooral letten op welke HTML je gebruikt en of je een button ook wel echt een button noemt of een checkbox ook echt een checkbox heb genoemd.
+
+In dit onderzoek heb ik ook gekeken naar verschillende manieren om een cookie melding te maken. Dit heb ik vooral gedaan omdat ik dit nog nooit eerder had gedaan en werkelijk waar geen idee heb hoe dit zou moeten en hoelang ik hiermee bezig zou zijn. Dit heb ik vervolgens opgelost door een beetje te testen met chatGPT.
+
+### Ontwerpen
+Hierna ben ik de ontwerp fase ingegaan, hierin heb ik 2 versies gemaakt van de cookie melding. Deze versies heb ik gemaakt op basis van andere cookie meldings die gebruikt worden op andere websites van FRD. De cookie melding heb ik dan ook voor beide mobiel en desktop gemaakt.
+<img width="1280" alt="Schermafbeelding 2024-03-15 203904" src="https://media.discordapp.net/attachments/793090681010257933/1222538726056394762/image.png?ex=661694e9&is=66041fe9&hm=a1c98ca65a81b145873601c2d791920953c7794fc4a8f30138882be033acfeca&=&format=webp&quality=lossless&width=2880&height=955">
+<img width="1280" alt="Schermafbeelding 2024-03-15 203904" src="https://cdn.discordapp.com/attachments/793090681010257933/1222538596913778708/image.png?ex=661694cb&is=66041fcb&hm=7d51c77a94f311bb566b2f036317185c376602a0048303b9fea43a16cd8577fb&">
+
+### Coderen
+Met alle code die ik hier heb geschreven, heb ik gecodeerd volgens de code standaarden die wij binnen FRD volgen.
+
+Vervolgens ben ik begonnen met het coderen van die cookie melding. Hier heb ik dan dus vooral gelet op of de melding toegankelijk kan blijven. Hieronder staan dan een paar voorbeelde van hoe ik regels 2.1.1 en 4.1.2 heb toegepast. Dit heb ik dus gedaan door mee te geven wat welke button en wat voor type het input veld is.
+```HTML
+<label>
+   <input type="checkbox" id="analyticsCheckbox"> Enable Analytics
+</label>
+
+<button class="accept-deny-button" onclick="acceptCookies()">Alle cookies accepteren</button>
+<button class="accept-deny-button" onclick="declineCookies()">Alles afwijzen</button>
+<button class="settings-button" onclick="toggleSettings()">Cookie-instellingen</button>
+```
+
+Hieronder staat een stukje van de JS die ik gebruikt heb om een daadwerkelijke cookie achtertelaten. Hiervoor heb ik dit nog nooit gedaan dus had ik hier echt nog wel aardig wat moeite mee om dit allemaal werkend te krijgen en dat je daadwerkelijk iets meegeeft aan de browser. wat ook te zien is in deze code is dat de cookie geldig is voor 1 jaar, dit is de maximum tijd dat een cookie geldig mag zijn.
+```JS
+function setCookie(name, value, days) {
+            var expires = "";
+            if (days) {
+                var date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                expires = "; expires=" + date.toUTCString();
+            }
+            document.cookie = name + "=" + (value || "") + expires + "; path=/";
+        }
+
+        function getCookie(name) {
+            var nameEQ = name + "=";
+            var ca = document.cookie.split(';');
+            for (var i = 0; i < ca.length; i++) {
+                var c = ca[i];
+                while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+                if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+            }
+            return null;
+        }
+
+        function deleteCookie(name) {
+            document.cookie = name + '=; Max-Age=-99999999;';
+        }
+
+        function checkCookies() {
+            var analyticsCookie = getCookie("analytics");
+            var preferencesCookie = getCookie("preferences");
+
+            if (analyticsCookie === "enabled") {
+                document.getElementById("analyticsCheckbox").checked = true;
+            }
+
+            if (preferencesCookie === "enabled") {
+                document.getElementById("preferencesCheckbox").checked = true;
+            }
+        }
+```
+
+Hieronder staat een stukje JS van de code voor de instellingen van de cookies, wat hier eigenlijk gebeurd is dat je een setting kan kiezen en de browser door middel van de cookie kan onthouden welke je heb aangeklikt en welke je hebt uit gezet.
+```JS
+function applySettings() {
+            var analyticsCheckbox = document.getElementById('analyticsCheckbox');
+            var preferencesCheckbox = document.getElementById('preferencesCheckbox');
+
+            if (analyticsCheckbox.checked) {
+                // Code to set analytics cookie
+                setCookie("analytics", "enabled", 365);
+            } else {
+                // Code to remove analytics cookie
+                deleteCookie("analytics");
+            }
+
+            if (preferencesCheckbox.checked) {
+                // Code to set preferences cookie
+                setCookie("preferences", "enabled", 365);
+            } else {
+                // Code to remove preferences cookie
+                deleteCookie("preferences");
+            }
+
+            closeCookiePopup();
+        }
+```
 
 # 4.1.3 Bewaakt de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
 ## Amber
