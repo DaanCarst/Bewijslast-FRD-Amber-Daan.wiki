@@ -99,3 +99,74 @@ Vervolgens heb ik mijn nieuwe bevindingen gedeeld binnen mijn team, Dit heb ik g
 # 4.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
 ## Amber
 ## Daan 4.5.3
+### Javascript cookie melding
+Op het begin van mijn stage ben ik bezig geweest met het maken van een cookie melding voor FRD. Met deze cookie melding had ik nog wat moeite met het fixen van de javascript, gellukig hebben wij iemand bij FRD die hier erg goed in is. Hij heeft mij kunnen helpen met het afmaken van de cookie melding.
+
+Hieronder staat een stukje van de JS die ik gebruikt heb om een daadwerkelijke cookie achtertelaten. Hiervoor heb ik dit nog nooit gedaan dus had ik hier echt nog wel aardig wat moeite mee om dit allemaal werkend te krijgen en dat je daadwerkelijk iets meegeeft aan de browser. wat ook te zien is in deze code is dat de cookie geldig is voor 1 jaar, dit is de maximum tijd dat een cookie geldig mag zijn.
+```JS
+function setCookie(name, value, days) {
+            var expires = "";
+            if (days) {
+                var date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                expires = "; expires=" + date.toUTCString();
+            }
+            document.cookie = name + "=" + (value || "") + expires + "; path=/";
+        }
+
+        function getCookie(name) {
+            var nameEQ = name + "=";
+            var ca = document.cookie.split(';');
+            for (var i = 0; i < ca.length; i++) {
+                var c = ca[i];
+                while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+                if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+            }
+            return null;
+        }
+
+        function deleteCookie(name) {
+            document.cookie = name + '=; Max-Age=-99999999;';
+        }
+
+        function checkCookies() {
+            var analyticsCookie = getCookie("analytics");
+            var preferencesCookie = getCookie("preferences");
+
+            if (analyticsCookie === "enabled") {
+                document.getElementById("analyticsCheckbox").checked = true;
+            }
+
+            if (preferencesCookie === "enabled") {
+                document.getElementById("preferencesCheckbox").checked = true;
+            }
+        }
+```
+
+Hieronder staat een stukje JS van de code voor de instellingen van de cookies, wat hier eigenlijk gebeurd is dat je een setting kan kiezen en de browser door middel van de cookie kan onthouden welke je heb aangeklikt en welke je hebt uit gezet. Dit is handig als je bijvoorbeeld alleen google analytics accepteert en niks anders.
+```JS
+function applySettings() {
+            var analyticsCheckbox = document.getElementById('analyticsCheckbox');
+            var preferencesCheckbox = document.getElementById('preferencesCheckbox');
+
+            if (analyticsCheckbox.checked) {
+                // Code to set analytics cookie
+                setCookie("analytics", "enabled", 365);
+            } else {
+                // Code to remove analytics cookie
+                deleteCookie("analytics");
+            }
+
+            if (preferencesCheckbox.checked) {
+                // Code to set preferences cookie
+                setCookie("preferences", "enabled", 365);
+            } else {
+                // Code to remove preferences cookie
+                deleteCookie("preferences");
+            }
+
+            closeCookiePopup();
+        }
+```
+
+
