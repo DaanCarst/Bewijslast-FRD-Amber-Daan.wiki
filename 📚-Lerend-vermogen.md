@@ -6,11 +6,7 @@ Op deze beurs hebben we rondgekeken bij andere bedrijven wat hun allemaal hebben
 
 # 4.5.2 Maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
 ## Amber
-## Daan
-
-# 4.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
-## Amber
-## Daan
+## Daan 4.5.2
 ### Cookiemelding
 Een van mijn eerste projecten bij FRD was het maken van een cookie melding, met deze cookie meldingen zou je de cookies op een website aan moeten kunnen zetten, uit moeten kunnen zetten en de instellingen mee aan kunnen passen. Wat ook nog een erg belangrijk punt was is dat deze melding volledig toegankelijk zou moeten zijn.
 
@@ -99,3 +95,7 @@ function applySettings() {
 ```
 ### Delen met de andere developers
 Vervolgens heb ik mijn nieuwe bevindingen gedeeld binnen mijn team, Dit heb ik gedaan door regelmatig een check in te doen zodat ik heb kunnen laten zien wat ik heb gedaan, en nog belangrijker hoe ik het heb gedaan. Hun hebben mij hier vervolgens met hun kennis feedback mee kunnen geven, hiermee ben ik dan vervolgens verder gegaan en heb dit toegepast.
+
+# 4.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
+## Amber
+## Daan
