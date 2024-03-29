@@ -98,4 +98,4 @@ Vervolgens heb ik mijn nieuwe bevindingen gedeeld binnen mijn team, Dit heb ik g
 
 # 4.5.3 Kent eigen capaciteiten en beperkingen, waardeert het vermogen van anderen, maakt dit bespreekbaar en schakelt zelfstandig hulp in waar nodig.
 ## Amber
-## Daan
+## Daan 4.5.3
