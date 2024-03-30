@@ -33,7 +33,7 @@ Ik heb eerlijk verteld dat Sveltekit nieuw is en er daarom twijfels kunnen ontst
 <img width="228" alt="image" src="https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/af904e63-a456-460f-bc8c-94e75714ad08">
 
 
-## Daan
+## Daan 4.3.2
 
 # 4.3.3 Documenteert op professionele wijze en bespreekt voortgang met belanghebbenden.
 ## Amber
