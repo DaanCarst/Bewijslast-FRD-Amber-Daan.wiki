@@ -5,6 +5,16 @@ Op donderdag 29 feb zijn we langs geweest op de Ipon beurs in Utrecht. Dit is ee
 Op deze beurs hebben we rondgekeken bij andere bedrijven wat hun allemaal hebben gemaakt en willen laten zien. Hier waren veel verschillende bedrijven die allemaal verschillende dingen hebben gemaakt zoals programma's dat games zoals Minecraft gebruikt om kinderen te leren over vakken zoals maatschappijkunde, geschiedenis & economie. Hier waren dan ook veel bedrijven die websites en apps hebben gemaakt. Magister was een van de bedrijven die hier met een stand stonden. Magister is een bedrijf waar scholen roosters kunnen plaatsen en docenten cijfers voor de studenten kunnen plaatsen. Zij hebben hier bijvoorbeeld nieuwe functies laten zien, ook hebben ze laten zien waar ze nu mee bezig zijn.
 
 ## Daan 4.5.1
+### bevindingen van FRD
+Ik heb tot nu toe erg veel geleerd bij FRD, ik heb ondere andere geleerd hoe je bepaalde dingen zou kunnen coderen in wordpress. Wordpress wordt erg veel gebruikt bij allemaal verschillende bedrijven, met wordpress kan je namelijk zonder al te veel verstand van websites een simpele pagina opzetten. In wordpress kan je dan ook custom code toepassen. Ik heb dan van Yunus van FRD meerdere dingen geleerd van hoe je custom elementen/pagina's kan maken met wordpress tot hoe je specefieke elementen kunt aanpassen met simpele CSS code.
+
+### Zelf gevonden  bevindingen
+Ik heb voor FRD ook veel speciale dingen zelf moeten uitzoeken, ik heb onder andere heel veel onderzoek gedaan naar cookie meldingen. Ik heb dan gekeken hoe andere websites hier aan voldoen, wat de WCAG richtlijnen zijn waar ik op moet letten en hoe ik het daad werkelijk werkend kan maken.
+
+Ook heb ik heel veel andere dingen uitegezocht. Amber heeft bijvoorbeeld veel moeten werken met storyblok, ik heb hier dan vaak over haar schouder bij mee gekeken. Zelf heb ik dan ook wat onderzoek gedaan naar Storyblok omdat de kans groot is dat ik er ook mee moet gaan werken. Ik heb dan onderzocht waarom mensen ervoor hebben gekozen om met storyblok te werken en waar dit goed voor is.
+
+### mailings lijsten en artikelen
+Er zijn meerdere mailings lijsten waar ik op geabonneerd ben zoals CSS Weekly, HTML5 weekly, JS weekly, web design weekly, frontend newsletter & web tools weekly. De meeste mails die ik hier dan van krijg met de nieuwe functies of trucjes lees ik dan door. Het komt niet heel vaak voor dat ik hier iets ook echt van gebruik, maar op z'n tijd komt er wel iets voorbij wat ik denk dat nuttig kan zijn voor bijvoorbeeld FRD.
 
 # 4.5.2 Maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
 ## Amber
