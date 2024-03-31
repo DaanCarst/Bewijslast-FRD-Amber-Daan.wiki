@@ -1,5 +1,5 @@
-## 4.4.1 Analyseert een vraag, signaleert knelpunten, kiest onderbouwd oplossingsrichting en valideert resultaten.
-### Amber
+# 4.4.1 Analyseert een vraag, signaleert knelpunten, kiest onderbouwd oplossingsrichting en valideert resultaten.
+## Amber
 ### Brainstorm sessie
 We hadden een ochtend een brainstorm sessie met zijn vieren over toegankelijkheid. Er kwamen drie vragen over toegankelijkheid en daar hadden we dus max. 2-3 minuten de tijd voor gekregen om te beantwoorden. Per vraag had ik verschillende antwoorden opgeschreven en die hebben we ook met elkaar besproken.
 
@@ -21,10 +21,10 @@ We hebben uiteindelijk alle 'beste' ideeën opgeschreven (ook in het Figma besta
 ### Mijn totaaloplossing
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/37a5fba4-15b0-4b8d-a30d-24d4a4db175f)
 
-### Daan
+## Daan 4.4.1
 
-## 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
-### Amber
+# 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
+## Amber
 ### Ontwerpen nieuwe contact/helpdesk pagina Crelo
 Ik heb een nieuwe taak gekregen, en dat is een contact/helpdesk pagina creëren voor de Crelo website. Crelo is een applicatie voor scholen wat een eenvoudige manier moet bieden voor scholen in het PO, VO en MBO om de ontwikkeling van leervaardigheden van leerlingen zowel op individueel als klasniveau te meten. Als je erover wilt lezen, kun je dat hier vinden: [Crelo Learning](https://crelolearning.nl/). Het idee is dat ik een supportpagina (helpdesk) ga ontwerpen en ontwikkelen voor Crelolearning.nl. Hierop kun je een contactformulier invullen, een FAQ bekijken en mogelijk ook een chatfunctie gebruiken.
 
@@ -47,10 +47,10 @@ Ik heb samen met mijn stagebegeleider gezeten en feedback gevraagd over mijn wir
 Ik mag mijn ontwerp uiteindelijk gaan ontwikkelen binnen Wordpress met Elementor. Ik mocht hier al eerder een beetje mee werken, maar nu mag ik volledig duiken in Wordpress. Het staat al vast dat ik de pagina mag gaan bouwen, maar wanneer het bouwen start is nog niet duidelijk. Zie hieronder: 
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/d0449612-0a13-42a8-afd0-37f788123a70)
 
-### Daan
+## Daan
 
-## 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
-### Amber:
+# 4.4.3 Bedenkt en implementeert complexe frontend code en gebruikt daarbij de fundamentele principes van het web, API's, databases, tools en frameworks.
+## Amber:
 Zoals ik had vermeld mocht ik werken aan de nieuwe overzichtspagina voor de blogs en de blogpagina zelf. Hieronder laat ik even de inrichting zien van het project.
 
 ### Projectinrichting
@@ -359,5 +359,5 @@ Uiteindelijk heb ik een dynamische blogpagina kunnen maken met Sveltekit & Story
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/dbb257a4-1418-492f-aa3c-c80c64eec725)
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/fe34b96a-bb7c-4e7a-87f3-51fca403f3b2)
 
-### Daan
+## Daan
 
