@@ -34,6 +34,13 @@ Ik heb eerlijk verteld dat Sveltekit nieuw is en er daarom twijfels kunnen ontst
 
 
 ## Daan 4.3.2
+### Schetsen AccessDash
+Ik heb voor FRD een nieuwe opdracht gekregen waar klanten een checklist zouden moeten invullen die hun kan helpen om hun website toegankelijk te houden.
+
+Ik ben begonnen door wat groffe schetsen te maken die mogelijk gebruikt zouden kunnen worden voor een nieuw toolboard dat binnen FRD gebruikt kan worden. Hiervoor heb ik gekeken naar een opdracht voor vervoerregio die ik eerder heb gemaakt. Hieronder staan 2 designs die ik heb gemaakt van 2 verschillende pagina's. Ik kan niet alle designs meegeven omdat deze nu van FRD zijn en ik deze dan niet zomaar vrij kan geven. De linker pagina is de pagina voor een partner, hier kunnen klanten kijken naar hoe hun pagina's precies scoren volgens de WCAG. De rechter pagina is het begin voor een checklist, hier kan je een checklist bij houden om de toegankelijkheid gemakkelijk te kunnen volgen. Hier kan je voor criteria ook meerdere dingen zien zoals welke gevolgen bepaalde criteria kunnen hebben voor bepaalde gebruikers.
+
+<img width="228" alt="image" src="https://media.discordapp.net/attachments/793090681010257933/1223952049230712852/image.png?ex=661bb92c&is=6609442c&hm=ad18c71f943233264773eacf8992dfe441c0a3bd4f269f7c6cfeac70077bd68f&=&format=webp&quality=lossless&width=855&height=1357">
+<img width="228" alt="image" src="https://cdn.discordapp.com/attachments/793090681010257933/1223952138259009636/image.png?ex=661bb941&is=66094441&hm=9013b835aae25a05ac20278de55e3e06f2ee88762f572d2c200aa260d3de3619&">
 
 # 4.3.3 Documenteert op professionele wijze en bespreekt voortgang met belanghebbenden.
 ## Amber
