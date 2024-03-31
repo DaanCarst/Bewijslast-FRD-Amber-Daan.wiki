@@ -141,7 +141,7 @@ Het volledig onderzoek over de voordelen en nadelen van Sveltekit & React kun je
 
 
 
-## Daan
+## Daan 4.1.3
 ### Screenreader tests en gebruikers test met Ihab
 
 Op vrijdag 1 maart heb ik samen met Ihab een gebruikers test gedaan op de nieuwe accessibility pagina van Future Ready Design. Ihab is blind, dus is het voor hem erg lastig om de meeste websites te gebruiken. Daarom zijn wij bij FRD erg druk bezig om websites voor mensen zoals als Ihab beschikbaar te maken. Voor deze website heb ik van tevoren ook veel onderzoek gedaan om oplossingen te vinden op het gebied van screen readers en toegankelijkheid. Ik heb vooral onderzoek gedaan naar verschillende plug-ins waarmee je meetings in kon plannen. Hier heb ik dan gekeken hoe toegankelijk deze zijn en of ze voor ons bruikbaar zijn. Ik heb testen gedaan op bijvoorbeeld cal.com en Calandly, hier kwam ik er dan op uit dat cal.com compleet niet toegankelijk is en dat Calandly op zich te doen is. Uiteindelijk kwam ik er op uit dat HubSpot de beste plug-in heeft wat betreft toegankelijkheid en bruikbaarheid.
