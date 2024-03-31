@@ -25,3 +25,6 @@ Elke maandag ouden we een weekly stand-up om te checken wat iedereen vorige week
 ## 4.2.3 Houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen.
 ### Amber
 ### Daan 4.2.3
+Bij mijn stage werken mensen met veel achtergronden zoals mensen die hiervoor een CMD, mediavormgeving, media development, marketing en fotografie opleiding hebben gedaan. Dit kan mij dan helpen om te zien wat hun kijk is op websites. Ook is er iemand bij mij op werk is die blind is, het is vooral erg intresant om te weten hoe hij websites ervaart, met hem heb ik dan ook meerdere user tests gedaan.
+
+Binnen FRD hebben wij ook meerdere keren een borrel gehad, hierin zijn wij dan samen gekomen om terug te kijken naar alle dingen die wij hebben behaald. Tijdens de rest van de borrel zijn we niet druk bezig met werk, maar zijn wij gezzelig games gaan spelen en bijpraten over ons persoonlijk leven.
