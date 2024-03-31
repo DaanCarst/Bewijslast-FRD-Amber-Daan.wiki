@@ -4,6 +4,8 @@ Op donderdag 29 feb zijn we langs geweest op de Ipon beurs in Utrecht. Dit is ee
 
 Op deze beurs hebben we rondgekeken bij andere bedrijven wat hun allemaal hebben gemaakt en willen laten zien. Hier waren veel verschillende bedrijven die allemaal verschillende dingen hebben gemaakt zoals programma's dat games zoals Minecraft gebruikt om kinderen te leren over vakken zoals maatschappijkunde, geschiedenis & economie. Hier waren dan ook veel bedrijven die websites en apps hebben gemaakt. Magister was een van de bedrijven die hier met een stand stonden. Magister is een bedrijf waar scholen roosters kunnen plaatsen en docenten cijfers voor de studenten kunnen plaatsen. Zij hebben hier bijvoorbeeld nieuwe functies laten zien, ook hebben ze laten zien waar ze nu mee bezig zijn.
 
+## Daan 4.5.1
+
 # 4.5.2 Maakt zelfstandig nieuwe materie eigen, gebruikt dit bij beroepstaken, deelt ervaring met belanghebbenden en leert van anderen.
 ## Amber
 ## Daan 4.5.2
