@@ -52,7 +52,7 @@ Je kunt de documenten wat ik heb geschreven hier vinden:
 - [Sveltekit-&-React-Onderzoek.pdf](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/files/14720500/Sveltekit-.-React-Onderzoek.pdf)
 - [Demo Storyblok.pdf](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/files/14720502/Demo.Storyblok.pdf)
 
-## Daan
+## Daan 4.3.3
 ### accessibility tests
 Voor Future Ready Design heb ik op het begin van mijn stage onderzoek gedaan naar verschillende plugins waarmee je gemakkelijk een meeting mee in kan plannen in google meets. Een veel voorkomend probleem met deze plugins is dat ze helemaal niet toegankelijk zijn wat er dan weer voor zou kunnen zorgen dat het je website naar beneden haalt en de hele WCAG score kan verpesten.
 
