@@ -22,6 +22,26 @@ We hebben uiteindelijk alle 'beste' ideeën opgeschreven (ook in het Figma besta
 ![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/37a5fba4-15b0-4b8d-a30d-24d4a4db175f)
 
 ## Daan 4.4.1
+### AccessDash brainstorm
+Wij hebben bij FRD een brainstorm sessie gehad over toegankelijkheid. Hier hebben wij 3 vragen beantwoord, deze vragen hebben wij gezet in een figjam bord waar wij dan dus allemaal onze antwoorden hebben gezet.
+
+Vervolgens hebben wij voor onze antwoorden verschillende oplossingen geschreven. Deze hebben wij met blauwe post-it notes eronder geschreven, nadat iedereen klaar was met het opschrijven van mogelijke oplossingen hebben wij dit met z'n alle besproken.
+
+Onze stage begeleider vond het erg waardevol om ook het oog van mij en amber op het probleem te hebben, dit kwam omdat het hem opviel dat wij hier heel anders naar kijken dan dat hun binnen het bedrijf zelf al doen. Wij kwamen namelijk een stuk meer met oplossingen binnen het digitaal vlak.
+
+Vervolgens hebben wij de beste ideeën opgeschreven en hebben wij hier een poll van gemaakt zodat wij konden stemmen. Hieruit hebben wij in het snel een oplossing moeten bedenken, hieruit hebben wij vervolgens een schets uit gemaakt om dit met elkaar te kunnen delen.
+
+### De problemen
+![image](https://cdn.discordapp.com/attachments/793090681010257933/1223962679216046150/image.png?ex=661bc312&is=66094e12&hm=f13c8e841f24932a4e0dbfda866b431cecddd86498430748e57efde158abddc4&)
+
+### Mijn mogelijke oplossingen voor de problemen die ik had opgeschreven
+![image](https://cdn.discordapp.com/attachments/793090681010257933/1223962823546241145/image.png?ex=661bc335&is=66094e35&hm=9e39c69da11709b0f62e0b70f4a71c86629bac737c2c1ec1b78e8ae7d4f7ddd6&)
+
+### De gestemde oplossingen die wij het beste vonden, en een totaaloplossing van moesten maken
+![image](https://github.com/DaanCarst/Bewijslast-FRD-Amber-Daan/assets/112861033/493c5b20-7da0-4a24-9b99-a3e8e42d9010)
+
+### Mijn totaaloplossing
+![image](https://media.discordapp.net/attachments/793090681010257933/1223962934271803422/image.png?ex=661bc34f&is=66094e4f&hm=43b725f7356c90d33bc80457dae6d66bccb2589cd8e4919c8f174a7b232beeb3&=&format=webp&quality=lossless&width=1189&height=905)
 
 # 4.4.2 Schetst om gedachten en processen bespreekbaar te maken, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
 ## Amber
