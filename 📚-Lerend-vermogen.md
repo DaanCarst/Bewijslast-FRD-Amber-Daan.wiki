@@ -8,7 +8,7 @@ Op deze beurs hebben we rondgekeken bij andere bedrijven wat hun allemaal hebben
 ### bevindingen van FRD
 Ik heb tot nu toe erg veel geleerd bij FRD, ik heb ondere andere geleerd hoe je bepaalde dingen zou kunnen coderen in wordpress. Wordpress wordt erg veel gebruikt bij allemaal verschillende bedrijven, met wordpress kan je namelijk zonder al te veel verstand van websites een simpele pagina opzetten. In wordpress kan je dan ook custom code toepassen. Ik heb dan van Yunus van FRD meerdere dingen geleerd van hoe je custom elementen/pagina's kan maken met wordpress tot hoe je specefieke elementen kunt aanpassen met simpele CSS code.
 
-### Zelf gevonden  bevindingen
+### Zelf gevonden bevindingen
 Ik heb voor FRD ook veel speciale dingen zelf moeten uitzoeken, ik heb onder andere heel veel onderzoek gedaan naar cookie meldingen. Ik heb dan gekeken hoe andere websites hier aan voldoen, wat de WCAG richtlijnen zijn waar ik op moet letten en hoe ik het daad werkelijk werkend kan maken.
 
 Ook heb ik heel veel andere dingen uitegezocht. Amber heeft bijvoorbeeld veel moeten werken met storyblok, ik heb hier dan vaak over haar schouder bij mee gekeken. Zelf heb ik dan ook wat onderzoek gedaan naar Storyblok omdat de kans groot is dat ik er ook mee moet gaan werken. Ik heb dan onderzocht waarom mensen ervoor hebben gekozen om met storyblok te werken en waar dit goed voor is.
